@@ -1,0 +1,192 @@
+<!-- <nav class="">
+  <div class="">
+
+      <div class="row ">
+    <a class="navbar-brand nav col-lg-2 col-md-3 col-sm-12" href="#">
+      <div class="img"><img src="https://i.ibb.co/sqKpbcr/salina.png" alt="" width="125" height="50"></div>
+    </a>
+
+    <a href="#a" data-toggle="collapse" class="navbar-toggler" >
+      <span class="navbar-toggler-icon"></span>
+    </a>
+    <div id="a" class="collapse navbar-collapse">
+    <ul class="nav col-lg-4 col-md-7 col-sm-12 col-xs-12">
+      <li class="nav-item">
+        <a class="nav-link " [ngClass]="{'active': activeTab === 'landing'}" routerLinkActive=" active" [routerLink]="['/landing']">Authors</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('forWho')">For who</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('Check')">Check demo</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('Opinions')">Opinions</a>
+      </li>
+    </ul>
+    </div>
+
+
+    <div class="col">
+      <div class="btn btn-primary"  >Button</div>
+    </div>
+
+  <div class="col  ">
+    <div class="right">
+      <button class="button">English</button>
+      <i class="fa fa-bell-o fa-lg" ></i>
+      <i class="fa fa-cog fa-lg " ></i>
+    </div>
+  </div>
+
+
+  </div>
+</div>
+
+</nav> -->
+
+
+
+
+<!-- <nav class="navbar body-tertiary fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand nav col-lg-2 col-md-3 col-sm-12" href="#">
+          <div class="img"><img src="https://i.ibb.co/sqKpbcr/salina.png" alt="" width="125" height="50"></div>
+        </a>
+        <button type="button" data-toggle="offcanvas" data-target="#myOffcanvas" >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="myOffcanvas" class="offcanvas" >
+          <div >
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="nav col-lg-4 col-md-7 col-sm-12 col-xs-12">
+              <li class="nav-item">
+                <a class="nav-link " [ngClass]="{'active': activeTab === 'landing'}" routerLinkActive=" active" [routerLink]="['/landing']">Authors</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " (click)="onClick('forWho')">For who</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " (click)="onClick('Check')">Check demo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " (click)="onClick('Opinions')">Opinions</a>
+              </li>
+            </ul>
+            <form class="d-flex mt-3" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+
+
+
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="btn btn-primary"  >Button</div>
+        </div>
+
+      <div class="col  ">
+        <div class="right">
+          <button class="button">English</button>
+          <i class="fa fa-bell-o fa-lg" ></i>
+          <i class="fa fa-cog fa-lg " ></i>
+        </div>
+      </div>
+
+      </div>
+
+
+
+    </nav> -->
+
+
+    <nav class="navbar body-tertiary fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand nav col-lg-2 col-md-3 col-sm-12" href="#">
+          <div class="img"><img src="https://i.ibb.co/sqKpbcr/salina.png" alt="" width="125" height="50"></div>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Offcanvas</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav col-lg-4 col-md-7 col-sm-12 col-xs-12">
+              <li class="nav-item">
+                <a class="nav-link " [ngClass]="{'active': activeTab === 'landing'}" routerLinkActive=" active" [routerLink]="['/landing']">Authors</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " (click)="onClick('forWho')">For who</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " (click)="onClick('Check')">Check demo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " (click)="onClick('Opinions')">Opinions</a>
+              </li>
+            </ul>
+
+          </div>
+
+          <div class="col">
+            <div class="btn btn-primary"  >Button</div>
+          </div>
+
+        </div>
+
+        <div class="col  ">
+          <div class="right">
+            <button class="button">English</button>
+            <i class="fa fa-bell-o fa-lg" ></i>
+            <i class="fa fa-cog fa-lg " ></i>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- <div class="container p-5">
+
+        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+          Button with data-bs-target
+        </button>
+
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">Admin</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+              <ul class="nav flex-column">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Active</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Link</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Link</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link disabled">Disabled</a>
+                  </li>
+                </ul>
+
+          </div>
+        </div>
+  </div> -->
+
+
+    </nav>
+
+
+
+
+

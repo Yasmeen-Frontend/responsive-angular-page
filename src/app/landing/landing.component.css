@@ -1,0 +1,100 @@
+.Authors{
+  text-align: left;
+  direction: center;
+padding:5%;
+margin: auto;
+ /* height: 600px;
+ height: 20%; */
+}
+
+.For_who{
+  background-color:#F5F5F5;
+
+  /* padding: 110px; */
+  padding:5%;
+  margin: auto;
+  text-align: left;
+
+ /* height: 700px;
+ height: 40%; */
+ vertical-align:middle;
+ justify-content: center;
+}
+
+.Check{
+    text-align: center;
+    /* padding: 100px; */
+    padding: 10%;
+    /* height: 600px; */
+    /* height: 60%; */
+    margin: auto;
+}
+
+.Opinions{
+  text-align: center;
+  /* padding: 100px; */
+  padding: 5%;
+  /* height: 70%; */
+  margin: auto;
+/* height: 400px */
+}
+div{
+  padding: 5px;
+}
+.Tcenter{
+  text-align: center;
+}
+
+.card{
+  background-color:#F3F3F3;
+  width: 30rem;
+  text-align: left;
+  padding: 30px 10px 30px 50px;
+}
+.fa-comment{
+  color: #0159DF;
+  /* background-color:#b2d623 ; */
+}
+.fa-star{
+  color:#FFBE0B
+}
+.button{
+  /* position: absolute;
+  top:50%; */
+  background-color:#ebf1f8;
+  color: #1419b8;
+  border:none;
+  border-radius:33px;
+  transition: 7s;
+  margin-left: 10px;
+  Width:141.57px;
+  Height:20%
+}
+.Button{
+  background-color:#0159DF;
+  color: white;
+  border:none;
+  border-radius:20px;
+  transition: 7s;
+margin-left: 10px;
+Width:98.57px;
+Height:40.98px
+}
+/* .video{
+  Width:444px;
+Height:50px;
+} */
+.auth{
+padding: 10%;
+/* align-items: center; */
+}
+/* .fa-star-o{
+  color:#FFBE0B
+} */
+/* .text{
+  margin-right: 10%;
+
+}
+.images{
+  margin-left: 10%;
+} */

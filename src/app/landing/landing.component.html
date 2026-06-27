@@ -1,0 +1,163 @@
+<ng-container *ngIf="isDesktop; else mobileNavbar">
+  <app-nav-big></app-nav-big>
+</ng-container>
+<ng-template #mobileNavbar>
+  <app-navbar></app-navbar>
+</ng-template>
+<!-- <app-navbar></app-navbar> -->
+<!-- <app-nav-big></app-nav-big> -->
+<section class="Authors container">
+  <div class="row container">
+    <div class="auth col " >
+      <h1>Write your Landing Title</h1>
+      <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+       Velit officia consequat duis enim velit mollit.</p>
+      <button class="Button">Authors</button>
+      <button class="button"  (click)="onClick('Check')">Check demo</button>
+    </div>
+    <div class="col ">
+      <img src="https://i.ibb.co/VWHXkW9/Screenshot-2023-08-14-115811.png" alt="phone">
+    </div>
+  </div>
+  <!-- <div class="row">
+    <div class="col-lg-1 col-md-12">
+      <div class="btn btn-primary">Authors</div>
+    </div>
+    <div class="col-lg-2 col-md-12">
+      <div class="btn btn-outline-secondary"  (click)="onClick('Check')">Check demo</div>
+    </div>
+  </div> -->
+</section>
+
+<section class="For_who" >
+  <div class="row">
+    <div class="images col " >
+      <div class="Tcenter"><h4 id="forWho">For who</h4>
+      Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.
+      </div>
+    </div>
+  </div>
+  <div class="row d-flex justify-content-center">
+    <div class="images col-lg-1 col-md-3 col-sm-2 ">
+      <p><img src="https://i.ibb.co/1ntRnx0/Screenshot-2023-08-22-153245.png" alt=""></p>
+    </div>
+    <div class="text col-lg-4 col-md-8 col-sm-4">
+      <h6>Contractors</h6>
+      <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+      Velit officia consequat duis enim velit mollit.</p>
+    </div>
+
+
+    <div class="images col-lg-1 col-md-3 col-sm-2 ">
+      <img src="https://i.ibb.co/1ntRnx0/Screenshot-2023-08-22-153245.png" alt="">
+    </div>
+    <div class="text col-lg-4 col-md-8 col-sm-4">
+      <h6>For freelaners</h6>
+      Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+      Velit officia consequat duis enim velit mollit.
+    </div>
+  </div>
+  <div class="row d-flex justify-content-center">
+    <div class="images col-lg-1 col-md-3 col-sm-2 ">
+        <img src="https://i.ibb.co/1ntRnx0/Screenshot-2023-08-22-153245.png" alt="">
+    </div>
+    <div class="text col-lg-4 col-md-8 col-sm-4">
+      <h6>For Real Estate Developers</h6>
+      Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+      Velit officia consequat duis enim velit mollit.
+    </div>
+    <div class="images col-lg-1 col-md-3 col-sm-2 ">
+      <img src="https://i.ibb.co/1ntRnx0/Screenshot-2023-08-22-153245.png" alt="">
+    </div>
+    <div class="text col-lg-4 col-md-8 col-sm-4">
+      <h6>For marketers</h6>
+      Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+      Velit officia consequat duis enim velit mollit.
+    </div>
+  </div>
+  <div class="row ">
+    <div class="d-flex justify-content-center">
+      <div class="btn btn-outline-secondary ">I want it</div>
+    </div>
+  </div>
+
+    <!-- <div class="row">
+    </div> -->
+  </section>
+
+  <section class="Check container">
+    <div class="row ">
+      <div class="col"><h3 id="Check">Check demo</h3>
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col">
+        <h4> Watch video</h4>
+        Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+        Velit officia consequat duis enim velit mollit.
+        <h4>sandbox</h4>
+        Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.
+        <h4> documentation</h4>
+        Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.
+      </div>
+      <div class="col">
+        <div class="video"><img src="https://i.ibb.co/7yr1tkM/Screenshot-2023-08-22-152620.png" alt="phone"></div>
+      </div>
+    </div>
+    <div class="row">
+    </div>
+  </section>
+
+  <section class="Opinions container">
+    <div class="row ">
+      <div class="col"><h5 id="Opinions">Opinions</h5>
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit.
+      </div>
+
+  <div class="row ">
+    <div class="col">
+      <div class="card" >
+        <div class="card-body">
+          <div class="col">
+          <h5 class="card-title"><i class="fa fa-comment"></i>Card title<i class="fa fa-star-o" aria-hidden="true"></i><i class="fa fa-star-o" aria-hidden="true"></i><i class="fa fa-star-o" aria-hidden="true"></i><i class="fa fa-star-o" aria-hidden="true"></i><i class="fa fa-star-o" aria-hidden="true"></i></h5>
+          <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card" >
+        <div class="card-body">
+          <div class="col">
+          <h5 class="card-title"><i class="fa fa-comment"></i>Card title<i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i></h5>
+          <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+      </div>
+
+
+
+    <div class="row">
+      <div class="col-6">
+      </div>
+      <div class="col-6">
+      </div>
+    </div>
+
+    <div class="row">
+    </div>
+
+  </section>
+
+

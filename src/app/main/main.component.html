@@ -1,0 +1,30 @@
+<app-header></app-header>
+
+<input type="text" [(ngModel)]="searchData"   placeholder="search" (keyup)="getdatasearch(searchData)">
+<table class="table table-hover">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">name</th>
+      <th scope="col">color</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let item of newArray">
+      <th scope="row">{{item.number}}</th>
+      <td>{{item.name}}</td>
+      <td>{{item.color}}</td>
+    </tr>
+    <tr>
+      <td >
+      <button (click)="previous()" class="btn btn-outline-warning">previous</button>
+      </td>
+      <td>
+      {{first}}{{"to"}}{{last}} {{"length"}} {{Length}}  </td>
+    <td>
+      <button (click)="Next()" class="btn btn-outline-warning">next</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- <button (click)="goToTheUser()">User</button> -->

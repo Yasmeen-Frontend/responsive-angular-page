@@ -1,0 +1,57 @@
+<nav class="">
+  <div class="">
+
+      <div class="row ">
+    <a class="navbar-brand nav col-lg-2 col-md-3 col-sm-12" href="#">
+      <div class="img"><img src="https://i.ibb.co/sqKpbcr/salina.png" alt="" width="125" height="50"></div>
+    </a>
+
+    <ul class="nav col-lg-4 col-md-7 col-sm-12 col-xs-12">
+      <li class="nav-item">
+        <a class="nav-link " [ngClass]="{'active': activeTab === 'landing'}" routerLinkActive=" active" [routerLink]="['/landing']">Authors</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('forWho')">For who</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('Check')">Check demo</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('Opinions')">Opinions</a>
+      </li>
+    </ul>
+
+<!-- <ul class="nav nav-tabs col-4">
+      <li class="nav-item">
+        <a class="nav-link " [ngClass]="{'active': activeTab === 'landing'}" routerLinkActive=" active" [routerLink]="['/landing']">Authors</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " (click)="onClick('forWho') ">For who</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" (click)="onClick('Check')">Check demo</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" (click)="onClick('Opinions')">Opinions</a>
+      </li>
+    </ul> -->
+
+    <div class="col">
+      <div class="btn btn-primary"  >Button</div>
+    </div>
+
+  <div class="col  ">
+    <div class="right">
+      <button class="button">English</button>
+      <i class="fa fa-bell-o fa-lg" ></i>
+      <i class="fa fa-cog fa-lg " ></i>
+    </div>
+  </div>
+
+
+  </div>
+</div>
+
+</nav>
+
+<!-- width="100" height="50"  -->
